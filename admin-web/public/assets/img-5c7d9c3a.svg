@@ -1,0 +1,8 @@
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.000000" height="20.000000" fill="none">
+	<rect id="客服" width="20.000000" height="20.000000" x="0.000000" y="0.000000" />
+	<g id="组合 7">
+		<path id="矢量 9" d="M2.5 11.6667L2.5 9.16667C2.5 7.58283 3.00141 6.03964 3.93237 4.75828C4.86333 3.47693 6.17605 2.52318 7.68237 2.03375C9.1887 1.54431 10.8113 1.54431 12.3176 2.03375C13.824 2.52318 15.1367 3.47693 16.0676 4.75828C16.9986 6.03964 17.5 7.58283 17.5 9.16667L17.5 12.5C17.5 16.6667 15 17.5 11.6667 17.5L10 17.5" fill-rule="nonzero" stroke="rgb(119,99,89)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.500000" />
+		<rect id="矩形 11" width="3.750000" height="6.250000" x="2.500000" y="8.333328" rx="1.666667" stroke="rgb(119,99,89)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.500000" />
+		<rect id="矩形 12" width="3.750000" height="6.250000" x="13.750000" y="8.333328" rx="1.666667" stroke="rgb(119,99,89)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.500000" />
+	</g>
+</svg>
