@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "uni-app": {
+      "commit": "a409c6fb3c5f6f8745d2f349a71380ca7058eccb",
+      "computedHash": "367fbfe46a32824cfca84292ae60db8eb904d17dcfceb4bf27a630abe3db29a1",
+      "skillPath": "skills/uni-app/SKILL.md",
+      "source": "uview-pro/skills",
+      "sourceType": "github"
+    },
+    "uview-pro": {
+      "commit": "a409c6fb3c5f6f8745d2f349a71380ca7058eccb",
+      "computedHash": "c3cd5374cefa6a59937563a004a2eccee4b0df81166b620aa4cc78c53d84143a",
+      "skillPath": "skills/uview-pro/SKILL.md",
+      "source": "uview-pro/skills",
+      "sourceType": "github"
+    },
+    "uview-pro-x": {
+      "commit": "a409c6fb3c5f6f8745d2f349a71380ca7058eccb",
+      "computedHash": "6462a508f6c760b74c24c8ca6418014e7ad3c4dc5026f99a71ee769df7d524ca",
+      "skillPath": "skills/uview-pro-x/SKILL.md",
+      "source": "uview-pro/skills",
+      "sourceType": "github"
+    },
+    "uview-pro-x-uts": {
+      "commit": "a409c6fb3c5f6f8745d2f349a71380ca7058eccb",
+      "computedHash": "87c6bd1c0b9a90f55060ffbdf32507977f2a25360e7100a42aefb1c3ce940ed2",
+      "skillPath": "skills/uview-pro-x-uts/SKILL.md",
+      "source": "uview-pro/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
